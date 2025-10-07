@@ -1,0 +1,121 @@
+* {
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:lightgray;
+  padding: 0.5rem 2rem;
+}
+
+.nav-links {   
+  display: flex;
+  gap: 1.5rem;
+  list-style: none; 
+  
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    padding: 0.5rem 0.5rem;
+    border-radius: 8px;    
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    background-color: rgb(163, 163, 163);
+    color: whitesmoke;    
+}
+
+
+.bookButton {
+    margin: 10px;
+    font-size: 1rem;
+    position: absolute;
+    top: 5%;
+    opacity: 0.7;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: rgb(0, 0, 0) 2px 2px 8px 2px;
+    transition: 0.2s;
+    
+}
+
+.bookButton:hover {
+    opacity: .9;
+    cursor: pointer;
+    box-shadow: rgb(0, 0, 0) 5px 5px 15px 5px;
+}
+
+.bookButton a {
+    text-decoration: none;
+    color: black
+}
+
+main  {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+@media screen and (max-width: 1200px) {
+    .grid {
+        grid-template-columns:  repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     text-align: center;
+}
+
+.card img {
+    height: 10rem;
+}
+
+.card a {
+    text-decoration: none;
+    color: black;
+    padding: 0.5rem;
+    border-radius: 10px;
+}
+
+.card a:hover {
+    background-color: lightgray;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s;
+  cursor: default;
+}

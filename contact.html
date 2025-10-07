@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">✈️ TravelCo</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section>
+            <form action="/action.php" method="post">
+                Name: <input name="name" type="text" /> <br />
+                Age: <input max="99" min="1" name="age" step="1" type="number" value="18" /> <br />
+                <select name="gender">
+                    <option selected="selected" value="male">Male</option>
+                    <option value="female">Female</option>
+                </select><br />
+                <input checked="checked" name="newsletter" type="radio" value="daily" /> Daily <input name="newsletter"
+                    type="radio" value="weekly" /> Weekly<br />
+                <textarea cols="20" name="comments" rows="5">Comment</textarea><br />
+                <label><input name="terms" type="checkbox" value="tandc" />Accept terms</label> <br />
+                <input type="submit" value="Submit" />
+            </form>
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
